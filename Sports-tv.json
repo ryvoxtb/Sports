@@ -1,5 +1,6 @@
 [
   { "id": "fifa", "name": "RYVOX FIFA 2026", "logo": "https://raw.githubusercontent.com/ryvoxtb/image/refs/heads/main/tvlogo/fifa2026.png" },
+  { "id": "somoytv", "name": "Somoy Tv", "logo": "https://raw.githubusercontent.com/ryvoxtb/image/refs/heads/main/tvlogo/Somoy-tv-Fifa-logo.png" },
   { "id": "T_Sports", "name": "T Sports", "logo": "https://raw.githubusercontent.com/ryvoxtb/image/refs/heads/main/tvlogo/Tsports-Fifa-logo.png" },
   { "id": "BTV", "name": "BTV", "logo": "https://raw.githubusercontent.com/ryvoxtb/image/refs/heads/main/tvlogo/Btv-Fifa-logo.png" },
   { "id": "A_sports", "name": "A sports", "logo": "https://raw.githubusercontent.com/ryvoxtb/image/refs/heads/main/tvlogo/A_Sports_Logo.png" },
